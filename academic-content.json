@@ -1,13 +1,4 @@
 {
-  "notices": [
-    {
-      "title": "Class routine",
-      "date": "2027-01-01",
-      "audience": "all",
-      "description": "The January 2027 teaching schedule is available below.",
-      "url": "#calendar",
-      "label": "View schedule"
-    }
-  ],
+  "notices": [],
   "materials": []
 }
